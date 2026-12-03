@@ -1,0 +1,7 @@
+GRUPO CRUMA · SITIO WEB ESTÁTICO
+1. Descomprime la carpeta completa. Abre index.html con Chrome, Edge o Firefox.
+2. GitHub Pages: sube index.html, site.css, site.js y assets/ a la raíz de la rama de publicación. Settings > Pages > Deploy from a branch > main / root.
+3. IONOS: sube los mismos archivos y carpeta assets/ al directorio web asignado a tu dominio mediante el administrador de archivos o SFTP. No requiere Node, React, npm ni compilación.
+4. Para SEO de producción, sustituye og:image por la URL absoluta de assets/og.jpg e incorpora la URL canónica del dominio definitivo. Los contactos se tomaron de la presentación: confirma su vigencia antes de publicar.
+5. Para reemplazar fotografías, conserva nombres de archivo o modifica las rutas en index.html. El héroe utiliza una sola fotografía fija, assets/hero.jpg, sin video, zoom ni paralaje.
+6. No se incluyen reseñas ni horarios por falta de datos. Las fuentes se aproximan mediante Montserrat/Kiona si están instaladas y alternativas del sistema; no se adjuntan licencias ni archivos de fuentes.

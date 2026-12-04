@@ -9,3 +9,6 @@ html{scroll-behavior:smooth}body{margin:0}
 .cruma .nav nav>a.nav-cta:hover{color:var(--button-orange-on-dark)}
 .cruma :is(.nav-cta,.cta,.secondary,.text-link,.process-cta,.contact-main,.filters button):hover{box-shadow:inset 0 0 0 1px var(--orange)}
 .cruma :is(.nav-toggle,.modal-close):hover{box-shadow:inset 0 0 0 1px var(--orange)}
+
+/* Engineering service: use the existing accordion and brand typography. */
+.cruma .engineering-list{margin:12px 0 12px 52px;padding-left:19px;color:#f2eedf;font-size:15px;line-height:1.6;max-width:470px;list-style:disc}.cruma .engineering-list li{margin:5px 0}.cruma .engineering-list li::marker{color:var(--orange)}
